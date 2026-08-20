@@ -1,0 +1,2 @@
+# mastervegeta-static
+static page
